@@ -8,17 +8,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0416-partition-equal-subset-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1049-last-stone-weight-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0416-partition-equal-subset-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1049-last-stone-weight-ii) |
 ## Knapsack Problem
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
