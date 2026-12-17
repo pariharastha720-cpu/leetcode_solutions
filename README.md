@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0416-partition-equal-subset-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1049-last-stone-weight-ii) |
+| [1470-shuffle-the-array](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1929-concatenation-of-array) |
 ## Dynamic Programming
 |  |
