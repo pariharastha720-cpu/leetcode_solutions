@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0645-set-mismatch) |
 | [1049-last-stone-weight-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1049-last-stone-weight-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1441-build-an-array-with-stack-operations](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1929-concatenation-of-array) |
 ## Dynamic Programming
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1441-build-an-array-with-stack-operations](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
@@ -65,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0322-coin-change) |
+## Stack
+|  |
+| ------- |
+| [1441-build-an-array-with-stack-operations](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1441-build-an-array-with-stack-operations) |
 <!---LeetCode Topics End-->
