@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0645-set-mismatch](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
@@ -83,4 +86,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0494-target-sum) |
+## String
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
