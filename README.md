@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0518-coin-change-ii) |
 | [0645-set-mismatch](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0645-set-mismatch) |
 | [1049-last-stone-weight-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1049-last-stone-weight-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1049-last-stone-weight-ii) |
 ## Knapsack Problem
 |  |
@@ -32,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
@@ -71,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0518-coin-change-ii) |
 ## Stack
 |  |
 | ------- |
