@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0518-coin-change-ii) |
+| [0636-exclusive-time-of-functions](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0636-exclusive-time-of-functions) |
 | [0645-set-mismatch](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0645-set-mismatch) |
 | [1049-last-stone-weight-ii](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1049-last-stone-weight-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0636-exclusive-time-of-functions](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0636-exclusive-time-of-functions) |
 | [1441-build-an-array-with-stack-operations](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1441-build-an-array-with-stack-operations) |
 ## Backtracking
 |  |
