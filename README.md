@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0049-group-anagrams) |
 ## Binary Search
