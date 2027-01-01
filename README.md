@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0115-distinct-subsequences](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0115-distinct-subsequences) |
 | [0300-longest-increasing-subsequence](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0322-coin-change) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0049-group-anagrams) |
+| [0115-distinct-subsequences](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0115-distinct-subsequences) |
 | [0516-longest-palindromic-subsequence](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/0583-delete-operation-for-two-strings) |
 | [1048-longest-string-chain](https://github.com/pariharastha720-cpu/leetcode_solutions/tree/master/1048-longest-string-chain) |
